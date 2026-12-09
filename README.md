@@ -6,7 +6,7 @@
 ---
 ![KharchaSaathi UI/UX Showcase](docs/showcase.png)
 
-## Overview
+## Overview##
 
 **KharchaSaathi** is a mobile-first personal and shared household (*Ghar ko Hisab*) expense manager built specifically for the Nepali financial ecosystem. Unlike generic global expense trackers, it models Nepali digital wallets and cooperatives alongside cash and bank accounts, splits shared bills into peer-to-peer *Sapati* ledgers without inflating personal spending, and organizes monthly insights by the official **Bikram Sambat (BS)** calendar.
 
